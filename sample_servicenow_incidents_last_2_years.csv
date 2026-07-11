@@ -1,0 +1,501 @@
+Number,Short description,Service,Assignment group,Priority,State,Opened,Resolved,Resolved by,Caller,Category,Subcategory,Business service,SLA breached
+INC1000269,High CPU on server,SAP,Server Team,3 - Moderate,In Progress,2024-07-11 20:15,2024-07-13 00:15,agent15,user109,Network,Oracle,Email,Yes
+INC1000022,Application unavailable,Database,DBA,3 - Moderate,In Progress,2024-07-12 16:10,2024-07-14 18:10,agent24,user902,Database,Oracle,Identity,No
+INC1000287,Database timeout,SAP,DBA,3 - Moderate,Closed,2024-07-17 04:33,2024-07-19 04:33,agent19,user605,Software,Oracle,Internet,No
+INC1000059,Application unavailable,Email,DBA,3 - Moderate,Closed,2024-07-20 19:51,2024-07-25 08:51,agent21,user948,Access,Oracle,Corporate Network,No
+INC1000107,Interface down on Cisco switch,Windows,NOC,4 - Low,Resolved,2024-07-22 13:00,2024-07-24 11:00,agent9,user153,Software,Oracle,Identity,Yes
+INC1000466,Email delivery delayed,Linux,Service Desk,4 - Low,Resolved,2024-07-22 16:52,2024-07-23 14:52,agent2,user695,Access,Oracle,Internet,No
+INC1000218,Disk space alert,Database,Service Desk,3 - Moderate,Resolved,2024-07-23 14:21,2024-07-25 00:21,agent11,user335,Access,Linux,Corporate Network,No
+INC1000137,Interface down on Cisco switch,Windows,DBA,3 - Moderate,Resolved,2024-07-25 03:50,2024-07-27 02:50,agent8,user240,Software,Switch,Email,Yes
+INC1000469,High CPU on server,Database,NOC,3 - Moderate,Closed,2024-07-27 14:02,2024-07-31 07:02,agent23,user548,Database,VPN,Internet,No
+INC1000494,Packet loss observed,SAP,Service Desk,3 - Moderate,In Progress,2024-07-28 16:03,2024-07-30 11:03,agent17,user868,Hardware,Linux,Identity,No
+INC1000335,Interface down on Cisco switch,SAP,Security,1 - Critical,Resolved,2024-08-01 07:42,2024-08-03 09:42,agent22,user311,Hardware,Oracle,Identity,Yes
+INC1000001,Interface down on Cisco switch,Security,Server Team,2 - High,Resolved,2024-08-04 16:28,2024-08-04 20:28,agent18,user303,Database,Windows,Corporate Network,No
+INC1000158,User unable to login,Windows,DBA,2 - High,In Progress,2024-08-07 00:41,2024-08-07 17:41,agent2,user719,Software,Oracle,Identity,No
+INC1000328,High CPU on server,Linux,NOC,3 - Moderate,Closed,2024-08-09 02:24,2024-08-10 01:24,agent11,user807,Software,Switch,Identity,No
+INC1000389,Disk space alert,Email,DBA,4 - Low,Closed,2024-08-10 23:21,2024-08-14 15:21,agent18,user841,Hardware,Switch,Internet,No
+INC1000152,VPN connectivity issue,Windows,Network Ops,2 - High,In Progress,2024-08-14 00:36,2024-08-18 06:36,agent13,user934,Database,Windows,Email,Yes
+INC1000290,Packet loss observed,Linux,Security,3 - Moderate,Closed,2024-08-14 02:21,2024-08-19 00:21,agent15,user865,Network,Linux,ERP,No
+INC1000203,Email delivery delayed,Security,NOC,3 - Moderate,Resolved,2024-08-15 04:15,2024-08-17 11:15,agent16,user132,Hardware,Windows,Corporate Network,No
+INC1000122,VPN connectivity issue,Network,Service Desk,3 - Moderate,Closed,2024-08-15 06:38,2024-08-16 11:38,agent7,user885,Software,Outlook,Email,No
+INC1000211,Disk space alert,Security,Network Ops,4 - Low,In Progress,2024-08-16 09:58,2024-08-18 06:58,agent14,user518,Software,VPN,Identity,No
+INC1000175,Application unavailable,Database,Server Team,3 - Moderate,Resolved,2024-08-17 19:03,2024-08-18 02:03,agent4,user541,Software,VPN,Email,No
+INC1000105,High CPU on server,SAP,NOC,3 - Moderate,In Progress,2024-08-19 06:51,2024-08-23 11:51,agent7,user700,Software,Outlook,Corporate Network,No
+INC1000299,Disk space alert,Linux,DBA,4 - Low,Resolved,2024-08-19 07:57,2024-08-20 05:57,agent13,user799,Access,Router,Email,No
+INC1000379,Database timeout,VPN,Network Ops,2 - High,In Progress,2024-08-21 05:12,2024-08-24 19:12,agent9,user249,Network,Oracle,Email,No
+INC1000496,VPN connectivity issue,Email,DBA,4 - Low,In Progress,2024-08-21 05:34,2024-08-23 17:34,agent9,user778,Hardware,Outlook,ERP,Yes
+INC1000144,Interface down on Cisco switch,Linux,NOC,3 - Moderate,Closed,2024-08-21 08:46,2024-08-23 11:46,agent8,user128,Hardware,Switch,Email,No
+INC1000024,High CPU on server,Email,Server Team,2 - High,Resolved,2024-08-24 04:18,2024-08-26 22:18,agent22,user982,Software,Windows,ERP,No
+INC1000014,Email delivery delayed,Email,Security,4 - Low,Closed,2024-08-24 23:48,2024-08-26 06:48,agent3,user878,Database,Outlook,Corporate Network,No
+INC1000308,High CPU on server,Email,Server Team,2 - High,Closed,2024-08-26 06:12,2024-08-26 09:12,agent3,user482,Access,Linux,ERP,No
+INC1000074,Database timeout,Cisco,NOC,4 - Low,Closed,2024-08-26 07:44,2024-08-27 05:44,agent23,user411,Access,VPN,Internet,No
+INC1000339,User unable to login,Database,Network Ops,4 - Low,In Progress,2024-08-29 14:00,2024-08-31 10:00,agent23,user767,Hardware,Router,Corporate Network,No
+INC1000434,Interface down on Cisco switch,SAP,Network Ops,4 - Low,Closed,2024-09-01 11:18,2024-09-03 12:18,agent12,user628,Database,Switch,Email,No
+INC1000471,Database timeout,Database,Server Team,2 - High,Closed,2024-09-02 11:57,2024-09-05 07:57,agent15,user100,Database,Windows,Corporate Network,Yes
+INC1000124,VPN connectivity issue,Linux,NOC,4 - Low,Closed,2024-09-04 23:35,2024-09-07 02:35,agent3,user982,Hardware,Linux,Identity,No
+INC1000155,High CPU on server,Security,Network Ops,4 - Low,Closed,2024-09-10 07:18,2024-09-12 15:18,agent4,user181,Hardware,Oracle,Email,No
+INC1000226,User unable to login,Email,Server Team,4 - Low,Resolved,2024-09-13 05:22,2024-09-15 21:22,agent8,user316,Database,Windows,Email,Yes
+INC1000143,Application unavailable,Security,Service Desk,2 - High,Closed,2024-09-14 03:32,2024-09-18 05:32,agent3,user327,Access,VPN,ERP,No
+INC1000063,Application unavailable,Security,Service Desk,4 - Low,In Progress,2024-09-15 11:56,2024-09-16 18:56,agent16,user761,Access,Windows,ERP,Yes
+INC1000393,Database timeout,Security,NOC,2 - High,In Progress,2024-09-16 23:30,2024-09-17 09:30,agent8,user364,Access,Windows,Identity,No
+INC1000234,User unable to login,Linux,NOC,3 - Moderate,Closed,2024-09-18 14:36,2024-09-20 12:36,agent14,user497,Network,Oracle,Internet,No
+INC1000099,Database timeout,Security,NOC,3 - Moderate,Closed,2024-09-19 03:22,2024-09-23 09:22,agent12,user788,Hardware,Linux,Identity,No
+INC1000320,High CPU on server,Windows,DBA,3 - Moderate,Closed,2024-09-19 18:54,2024-09-23 05:54,agent6,user556,Network,VPN,Identity,No
+INC1000295,User unable to login,Linux,Server Team,3 - Moderate,Resolved,2024-09-19 20:19,2024-09-23 16:19,agent22,user406,Hardware,Outlook,Corporate Network,Yes
+INC1000003,User unable to login,Database,NOC,2 - High,In Progress,2024-09-21 00:54,2024-09-23 01:54,agent15,user649,Network,Windows,ERP,No
+INC1000021,Interface down on Cisco switch,VPN,DBA,4 - Low,Closed,2024-09-21 10:32,2024-09-26 09:32,agent16,user318,Access,Switch,Corporate Network,No
+INC1000483,High CPU on server,VPN,Network Ops,3 - Moderate,Closed,2024-09-22 05:38,2024-09-22 10:38,agent19,user355,Software,VPN,Email,Yes
+INC1000173,Disk space alert,Linux,Service Desk,3 - Moderate,Resolved,2024-09-24 04:42,2024-09-24 11:42,agent11,user691,Hardware,Router,Corporate Network,No
+INC1000087,VPN connectivity issue,VPN,DBA,4 - Low,In Progress,2024-09-26 10:45,2024-09-29 06:45,agent5,user176,Access,Outlook,Email,No
+INC1000359,VPN connectivity issue,Database,Network Ops,2 - High,In Progress,2024-09-26 12:34,2024-09-30 21:34,agent11,user536,Network,Switch,ERP,Yes
+INC1000208,VPN connectivity issue,SAP,Security,1 - Critical,Resolved,2024-09-27 08:51,2024-09-30 13:51,agent13,user549,Software,Linux,Corporate Network,Yes
+INC1000068,Database timeout,Cisco,DBA,1 - Critical,Closed,2024-09-28 16:22,2024-10-03 08:22,agent11,user288,Network,VPN,Identity,Yes
+INC1000128,High CPU on server,VPN,Security,3 - Moderate,Resolved,2024-09-28 20:24,2024-09-29 15:24,agent6,user891,Access,Windows,Internet,No
+INC1000451,Application unavailable,Security,NOC,2 - High,Resolved,2024-09-29 00:13,2024-09-29 13:13,agent25,user506,Database,Outlook,ERP,Yes
+INC1000244,Interface down on Cisco switch,Security,Security,2 - High,In Progress,2024-10-01 06:56,2024-10-01 08:56,agent18,user694,Database,Router,Identity,No
+INC1000057,Database timeout,Linux,DBA,1 - Critical,In Progress,2024-10-02 23:06,2024-10-06 02:06,agent7,user177,Database,Oracle,Corporate Network,Yes
+INC1000100,VPN connectivity issue,Security,Network Ops,3 - Moderate,In Progress,2024-10-03 03:43,2024-10-06 18:43,agent8,user763,Network,Oracle,Identity,No
+INC1000243,User unable to login,VPN,Security,3 - Moderate,In Progress,2024-10-03 22:47,2024-10-08 01:47,agent2,user676,Access,Outlook,Email,No
+INC1000491,User unable to login,Windows,Service Desk,3 - Moderate,Closed,2024-10-06 09:42,2024-10-09 23:42,agent12,user708,Network,Outlook,Email,No
+INC1000361,Application unavailable,Database,DBA,3 - Moderate,In Progress,2024-10-07 09:58,2024-10-09 13:58,agent16,user919,Access,Oracle,Corporate Network,Yes
+INC1000440,User unable to login,Network,NOC,3 - Moderate,In Progress,2024-10-12 11:49,2024-10-16 05:49,agent7,user488,Database,Switch,Email,No
+INC1000163,Interface down on Cisco switch,Cisco,NOC,4 - Low,Closed,2024-10-13 06:21,2024-10-14 08:21,agent18,user686,Hardware,Windows,Internet,No
+INC1000165,Application unavailable,Cisco,Security,4 - Low,In Progress,2024-10-16 08:15,2024-10-18 01:15,agent12,user231,Database,Oracle,Internet,No
+INC1000350,Database timeout,VPN,NOC,3 - Moderate,Resolved,2024-10-19 03:26,2024-10-19 17:26,agent10,user397,Access,Oracle,Internet,No
+INC1000172,Packet loss observed,Email,Network Ops,3 - Moderate,Resolved,2024-10-20 13:39,2024-10-24 15:39,agent15,user225,Hardware,Windows,Corporate Network,No
+INC1000362,High CPU on server,Email,DBA,4 - Low,In Progress,2024-10-21 22:11,2024-10-25 16:11,agent16,user921,Database,Oracle,Identity,No
+INC1000454,Application unavailable,Linux,Server Team,3 - Moderate,In Progress,2024-10-23 22:43,2024-10-27 16:43,agent21,user646,Hardware,VPN,Identity,No
+INC1000261,VPN connectivity issue,Database,Security,4 - Low,Resolved,2024-10-24 07:33,2024-10-28 08:33,agent23,user986,Software,Router,Corporate Network,No
+INC1000332,VPN connectivity issue,VPN,Service Desk,4 - Low,Resolved,2024-10-24 08:41,2024-10-28 12:41,agent2,user355,Network,Windows,ERP,No
+INC1000145,Application unavailable,VPN,Security,3 - Moderate,Closed,2024-10-25 21:02,2024-10-26 02:02,agent15,user730,Network,Switch,ERP,No
+INC1000209,Interface down on Cisco switch,Windows,Server Team,4 - Low,In Progress,2024-10-27 20:18,2024-10-30 13:18,agent25,user788,Hardware,Router,Email,No
+INC1000179,High CPU on server,Windows,Server Team,4 - Low,Closed,2024-11-03 16:27,2024-11-06 22:27,agent6,user502,Database,Oracle,Email,No
+INC1000358,Email delivery delayed,Email,Network Ops,4 - Low,In Progress,2024-11-03 20:15,2024-11-04 08:15,agent8,user567,Hardware,VPN,Identity,Yes
+INC1000288,VPN connectivity issue,SAP,Server Team,4 - Low,Closed,2024-11-04 22:45,2024-11-04 23:45,agent21,user959,Network,VPN,ERP,No
+INC1000293,Application unavailable,Windows,DBA,2 - High,Resolved,2024-11-08 17:03,2024-11-09 07:03,agent18,user466,Software,Windows,Email,No
+INC1000120,VPN connectivity issue,Email,Network Ops,4 - Low,Closed,2024-11-08 20:13,2024-11-09 17:13,agent22,user534,Access,Linux,Identity,No
+INC1000072,Application unavailable,Database,NOC,3 - Moderate,Resolved,2024-11-09 13:58,2024-11-09 14:58,agent10,user823,Hardware,Oracle,Identity,Yes
+INC1000317,Interface down on Cisco switch,SAP,DBA,2 - High,In Progress,2024-11-10 00:37,2024-11-10 07:37,agent18,user839,Database,VPN,Email,No
+INC1000304,Interface down on Cisco switch,Database,Server Team,3 - Moderate,In Progress,2024-11-11 23:37,2024-11-12 12:37,agent2,user882,Software,Linux,Identity,No
+INC1000426,VPN connectivity issue,Email,Service Desk,4 - Low,Closed,2024-11-12 20:22,2024-11-14 22:22,agent20,user545,Network,Switch,Email,No
+INC1000316,Email delivery delayed,Windows,Server Team,2 - High,In Progress,2024-11-12 23:28,2024-11-16 21:28,agent16,user821,Network,Windows,Corporate Network,No
+INC1000399,Database timeout,SAP,NOC,3 - Moderate,Resolved,2024-11-13 00:24,2024-11-14 00:24,agent22,user918,Database,Outlook,ERP,No
+INC1000139,High CPU on server,Cisco,NOC,4 - Low,Closed,2024-11-14 00:30,2024-11-15 00:30,agent12,user792,Software,Windows,Internet,No
+INC1000194,Database timeout,VPN,NOC,3 - Moderate,In Progress,2024-11-14 05:06,2024-11-18 03:06,agent11,user909,Hardware,Linux,Corporate Network,No
+INC1000315,VPN connectivity issue,Database,NOC,2 - High,Closed,2024-11-14 08:08,2024-11-16 18:08,agent9,user207,Network,VPN,Corporate Network,No
+INC1000256,Interface down on Cisco switch,Database,NOC,3 - Moderate,Closed,2024-11-17 21:49,2024-11-18 08:49,agent8,user650,Hardware,Router,Identity,No
+INC1000417,Application unavailable,Email,Service Desk,4 - Low,Closed,2024-11-18 06:33,2024-11-22 03:33,agent13,user235,Network,Switch,Corporate Network,No
+INC1000220,Application unavailable,VPN,Server Team,4 - Low,In Progress,2024-11-19 11:20,2024-11-20 05:20,agent2,user636,Network,Outlook,ERP,Yes
+INC1000091,Disk space alert,SAP,DBA,2 - High,In Progress,2024-11-20 00:43,2024-11-20 23:43,agent5,user337,Access,Oracle,Email,No
+INC1000182,Disk space alert,VPN,Security,4 - Low,Resolved,2024-11-20 10:34,2024-11-23 06:34,agent2,user686,Network,Router,ERP,No
+INC1000324,Interface down on Cisco switch,VPN,NOC,4 - Low,Closed,2024-11-22 06:41,2024-11-23 04:41,agent3,user799,Access,Router,Corporate Network,No
+INC1000404,Database timeout,VPN,Server Team,4 - Low,Resolved,2024-11-24 12:35,2024-11-27 23:35,agent9,user851,Network,Oracle,ERP,Yes
+INC1000060,Database timeout,Security,DBA,3 - Moderate,Closed,2024-11-24 19:25,2024-11-28 17:25,agent14,user945,Database,VPN,Email,No
+INC1000424,Application unavailable,Database,Network Ops,3 - Moderate,In Progress,2024-11-26 19:34,2024-11-28 19:34,agent12,user892,Access,Oracle,Corporate Network,Yes
+INC1000067,Packet loss observed,VPN,Network Ops,1 - Critical,Resolved,2024-11-27 09:01,2024-11-29 00:01,agent2,user666,Hardware,Oracle,Corporate Network,No
+INC1000118,Disk space alert,Email,Service Desk,2 - High,In Progress,2024-11-28 21:38,2024-12-03 13:38,agent21,user131,Network,Oracle,Internet,No
+INC1000436,Interface down on Cisco switch,Cisco,Security,4 - Low,Resolved,2024-11-29 23:20,2024-12-03 23:20,agent8,user853,Software,Outlook,Email,No
+INC1000249,Disk space alert,Network,Security,4 - Low,In Progress,2024-12-02 18:30,2024-12-06 04:30,agent7,user560,Database,Windows,Identity,Yes
+INC1000498,Application unavailable,Security,Security,3 - Moderate,Resolved,2024-12-02 19:04,2024-12-03 21:04,agent2,user353,Database,VPN,Email,No
+INC1000372,Disk space alert,SAP,DBA,4 - Low,Resolved,2024-12-03 16:03,2024-12-04 08:03,agent23,user446,Network,Outlook,Identity,Yes
+INC1000460,VPN connectivity issue,Security,NOC,1 - Critical,Resolved,2024-12-03 20:38,2024-12-05 14:38,agent4,user388,Hardware,Router,Identity,Yes
+INC1000207,Email delivery delayed,Network,Security,4 - Low,Closed,2024-12-04 09:31,2024-12-09 09:31,agent20,user884,Network,Router,Corporate Network,Yes
+INC1000470,User unable to login,Windows,Security,2 - High,Closed,2024-12-05 09:40,2024-12-08 10:40,agent9,user988,Database,Outlook,Internet,No
+INC1000023,VPN connectivity issue,Security,NOC,3 - Moderate,In Progress,2024-12-05 11:57,2024-12-07 01:57,agent11,user158,Network,Linux,Identity,No
+INC1000083,High CPU on server,Email,Network Ops,3 - Moderate,Closed,2024-12-06 01:14,2024-12-10 23:14,agent11,user906,Database,VPN,ERP,No
+INC1000066,Database timeout,Security,Server Team,4 - Low,Closed,2024-12-06 18:34,2024-12-07 22:34,agent4,user952,Software,VPN,Corporate Network,No
+INC1000478,High CPU on server,Security,Security,4 - Low,In Progress,2024-12-08 00:00,2024-12-10 20:00,agent14,user864,Network,Outlook,Internet,No
+INC1000255,Packet loss observed,Security,Security,3 - Moderate,Closed,2024-12-09 13:27,2024-12-13 22:27,agent14,user801,Access,Windows,Identity,No
+INC1000178,Packet loss observed,Network,NOC,3 - Moderate,Resolved,2024-12-12 14:42,2024-12-15 20:42,agent5,user830,Hardware,Outlook,Identity,No
+INC1000035,User unable to login,Database,Service Desk,4 - Low,Resolved,2024-12-13 00:18,2024-12-17 09:18,agent1,user775,Software,Windows,Email,No
+INC1000319,High CPU on server,Database,NOC,1 - Critical,Closed,2024-12-13 02:12,2024-12-13 15:12,agent4,user415,Access,Windows,Identity,No
+INC1000313,User unable to login,Database,NOC,4 - Low,In Progress,2024-12-20 20:47,2024-12-22 04:47,agent1,user149,Access,Windows,Identity,No
+INC1000259,User unable to login,Linux,Service Desk,4 - Low,In Progress,2024-12-21 00:24,2024-12-25 08:24,agent5,user903,Software,Outlook,Corporate Network,Yes
+INC1000008,Application unavailable,VPN,Network Ops,3 - Moderate,Resolved,2024-12-23 03:38,2024-12-26 15:38,agent8,user862,Database,Linux,Email,No
+INC1000188,Database timeout,Security,Security,4 - Low,Closed,2024-12-24 05:00,2024-12-25 07:00,agent5,user211,Database,Oracle,Internet,No
+INC1000018,Application unavailable,SAP,DBA,2 - High,Closed,2024-12-24 09:39,2024-12-27 07:39,agent7,user196,Network,Oracle,Identity,No
+INC1000146,Packet loss observed,Linux,NOC,2 - High,Closed,2024-12-25 12:05,2024-12-29 23:05,agent8,user408,Network,Switch,Corporate Network,No
+INC1000265,Application unavailable,Database,Network Ops,4 - Low,Closed,2024-12-27 04:38,2024-12-29 11:38,agent11,user660,Database,Router,Internet,No
+INC1000045,Packet loss observed,Cisco,NOC,4 - Low,In Progress,2024-12-27 23:29,2024-12-28 22:29,agent8,user968,Network,Windows,Corporate Network,No
+INC1000488,Disk space alert,VPN,Service Desk,3 - Moderate,Closed,2024-12-30 11:58,2025-01-01 19:58,agent3,user587,Database,Oracle,ERP,No
+INC1000286,VPN connectivity issue,Linux,NOC,3 - Moderate,Closed,2024-12-31 08:28,2025-01-04 15:28,agent10,user892,Hardware,VPN,ERP,No
+INC1000310,High CPU on server,Linux,Network Ops,3 - Moderate,In Progress,2024-12-31 09:26,2025-01-03 23:26,agent23,user401,Software,Router,ERP,No
+INC1000285,User unable to login,Database,NOC,3 - Moderate,In Progress,2025-01-01 09:16,2025-01-03 03:16,agent12,user222,Database,Oracle,ERP,No
+INC1000449,Database timeout,Database,Server Team,3 - Moderate,In Progress,2025-01-04 06:17,2025-01-05 23:17,agent13,user377,Access,Outlook,Email,No
+INC1000352,High CPU on server,SAP,Security,4 - Low,Resolved,2025-01-04 10:01,2025-01-05 15:01,agent19,user616,Software,Switch,Email,Yes
+INC1000437,User unable to login,VPN,NOC,4 - Low,Resolved,2025-01-05 00:44,2025-01-06 02:44,agent3,user792,Access,Linux,ERP,Yes
+INC1000420,Disk space alert,Windows,Server Team,3 - Moderate,In Progress,2025-01-05 05:56,2025-01-09 12:56,agent25,user957,Database,Switch,Identity,No
+INC1000412,Database timeout,SAP,Service Desk,3 - Moderate,Resolved,2025-01-05 15:20,2025-01-06 01:20,agent6,user470,Database,Oracle,ERP,No
+INC1000461,Application unavailable,SAP,Network Ops,2 - High,Closed,2025-01-07 19:54,2025-01-08 07:54,agent10,user904,Access,VPN,Identity,Yes
+INC1000318,Packet loss observed,Cisco,Service Desk,1 - Critical,Resolved,2025-01-11 12:13,2025-01-12 01:13,agent12,user103,Access,Switch,Email,No
+INC1000381,Database timeout,Network,DBA,4 - Low,Closed,2025-01-11 13:06,2025-01-14 07:06,agent14,user907,Hardware,Linux,ERP,Yes
+INC1000026,Database timeout,Cisco,Network Ops,3 - Moderate,Resolved,2025-01-12 09:25,2025-01-13 19:25,agent1,user569,Database,Linux,ERP,Yes
+INC1000189,Packet loss observed,SAP,Security,4 - Low,Resolved,2025-01-15 07:44,2025-01-15 14:44,agent2,user202,Access,VPN,Identity,Yes
+INC1000414,High CPU on server,VPN,Security,2 - High,In Progress,2025-01-16 06:20,2025-01-16 12:20,agent2,user686,Software,Switch,Corporate Network,No
+INC1000133,Application unavailable,Security,Server Team,3 - Moderate,In Progress,2025-01-19 10:16,2025-01-23 05:16,agent6,user472,Hardware,VPN,Identity,No
+INC1000465,Interface down on Cisco switch,Windows,NOC,4 - Low,In Progress,2025-01-23 18:05,2025-01-26 08:05,agent7,user215,Software,Oracle,Identity,No
+INC1000421,Email delivery delayed,Database,Server Team,4 - Low,In Progress,2025-01-24 16:33,2025-01-27 06:33,agent14,user363,Software,Switch,ERP,Yes
+INC1000092,Application unavailable,Database,Security,1 - Critical,In Progress,2025-01-25 07:38,2025-01-28 21:38,agent6,user175,Access,VPN,Internet,No
+INC1000344,Email delivery delayed,Cisco,NOC,3 - Moderate,In Progress,2025-01-29 09:10,2025-02-01 12:10,agent19,user694,Database,Switch,Identity,No
+INC1000423,User unable to login,Database,Security,3 - Moderate,Closed,2025-01-29 23:02,2025-02-03 13:02,agent25,user308,Access,Linux,Internet,No
+INC1000197,Interface down on Cisco switch,Network,Security,3 - Moderate,Resolved,2025-01-30 03:42,2025-02-02 15:42,agent15,user414,Software,Windows,Internet,No
+INC1000452,Disk space alert,Database,Service Desk,2 - High,Resolved,2025-01-30 20:27,2025-02-03 04:27,agent24,user390,Access,Oracle,Corporate Network,No
+INC1000489,Disk space alert,VPN,Service Desk,3 - Moderate,Closed,2025-01-30 22:26,2025-01-31 09:26,agent18,user302,Access,Windows,Internet,No
+INC1000458,Interface down on Cisco switch,Security,Server Team,3 - Moderate,In Progress,2025-01-31 06:18,2025-01-31 17:18,agent22,user378,Hardware,Oracle,Internet,No
+INC1000321,VPN connectivity issue,VPN,Security,4 - Low,In Progress,2025-01-31 14:08,2025-02-01 19:08,agent4,user187,Hardware,Outlook,Internet,No
+INC1000294,High CPU on server,Database,Security,2 - High,In Progress,2025-02-01 20:06,2025-02-06 10:06,agent20,user141,Software,Outlook,Email,No
+INC1000048,Packet loss observed,Email,Service Desk,3 - Moderate,Resolved,2025-02-07 01:08,2025-02-08 20:08,agent8,user492,Software,Oracle,Corporate Network,Yes
+INC1000121,Email delivery delayed,Windows,DBA,4 - Low,Resolved,2025-02-08 04:11,2025-02-09 08:11,agent10,user794,Database,Windows,Internet,No
+INC1000191,Email delivery delayed,SAP,Server Team,2 - High,In Progress,2025-02-17 16:31,2025-02-21 03:31,agent24,user970,Network,Router,Identity,No
+INC1000456,Application unavailable,Cisco,Network Ops,3 - Moderate,Resolved,2025-02-18 17:38,2025-02-21 06:38,agent25,user540,Hardware,Linux,Corporate Network,Yes
+INC1000435,User unable to login,Email,Server Team,3 - Moderate,Resolved,2025-02-19 03:27,2025-02-19 15:27,agent16,user421,Hardware,Router,Internet,No
+INC1000115,Email delivery delayed,Security,Service Desk,3 - Moderate,Resolved,2025-02-19 09:48,2025-02-22 14:48,agent22,user593,Software,Outlook,ERP,No
+INC1000148,User unable to login,SAP,Server Team,1 - Critical,Closed,2025-02-22 05:42,2025-02-24 12:42,agent6,user780,Network,Linux,Email,Yes
+INC1000497,Disk space alert,SAP,DBA,4 - Low,In Progress,2025-02-23 04:30,2025-02-27 20:30,agent23,user201,Hardware,Windows,Internet,Yes
+INC1000064,Interface down on Cisco switch,Database,Security,3 - Moderate,In Progress,2025-02-24 12:56,2025-02-25 17:56,agent12,user584,Database,Linux,Email,No
+INC1000275,Interface down on Cisco switch,Cisco,DBA,2 - High,Resolved,2025-02-25 13:18,2025-03-01 00:18,agent8,user611,Database,Switch,Internet,Yes
+INC1000206,Packet loss observed,Linux,Server Team,4 - Low,Closed,2025-02-27 17:53,2025-03-02 05:53,agent8,user353,Access,VPN,Corporate Network,No
+INC1000323,VPN connectivity issue,Security,Server Team,3 - Moderate,In Progress,2025-02-28 03:00,2025-02-28 14:00,agent19,user793,Database,Router,ERP,No
+INC1000330,User unable to login,Database,Security,3 - Moderate,Closed,2025-03-01 09:21,2025-03-05 09:21,agent20,user761,Network,Router,Identity,No
+INC1000309,High CPU on server,Linux,Security,2 - High,Closed,2025-03-02 09:18,2025-03-04 03:18,agent21,user424,Software,Oracle,Internet,No
+INC1000215,Interface down on Cisco switch,Email,Security,1 - Critical,Closed,2025-03-03 11:50,2025-03-08 08:50,agent8,user812,Database,Oracle,Corporate Network,No
+INC1000136,User unable to login,VPN,Security,3 - Moderate,In Progress,2025-03-08 11:01,2025-03-11 11:01,agent24,user801,Database,Switch,Identity,No
+INC1000347,Application unavailable,Database,Service Desk,2 - High,Resolved,2025-03-11 10:27,2025-03-14 20:27,agent19,user882,Software,Windows,ERP,No
+INC1000183,Interface down on Cisco switch,Linux,Server Team,2 - High,In Progress,2025-03-11 15:39,2025-03-13 21:39,agent16,user993,Network,Oracle,Corporate Network,No
+INC1000239,Application unavailable,SAP,Network Ops,4 - Low,Closed,2025-03-15 21:09,2025-03-17 11:09,agent9,user936,Access,VPN,ERP,No
+INC1000325,Email delivery delayed,Email,DBA,4 - Low,In Progress,2025-03-16 08:33,2025-03-21 05:33,agent13,user665,Hardware,Outlook,Email,No
+INC1000132,High CPU on server,Network,DBA,3 - Moderate,Resolved,2025-03-17 17:41,2025-03-20 23:41,agent11,user831,Network,Linux,Corporate Network,Yes
+INC1000196,Database timeout,Linux,Service Desk,3 - Moderate,Closed,2025-03-19 08:22,2025-03-24 08:22,agent25,user373,Hardware,VPN,Internet,Yes
+INC1000487,High CPU on server,Network,Security,4 - Low,In Progress,2025-03-21 20:34,2025-03-24 13:34,agent13,user556,Database,Linux,Internet,Yes
+INC1000123,Disk space alert,VPN,Service Desk,1 - Critical,Closed,2025-03-22 20:38,2025-03-23 12:38,agent18,user820,Software,Linux,Internet,No
+INC1000462,High CPU on server,Network,Network Ops,4 - Low,Closed,2025-03-24 12:16,2025-03-24 23:16,agent3,user656,Access,Router,Corporate Network,No
+INC1000312,User unable to login,Windows,Service Desk,2 - High,In Progress,2025-03-25 05:25,2025-03-29 05:25,agent3,user941,Hardware,Windows,ERP,No
+INC1000127,Packet loss observed,Email,Server Team,2 - High,In Progress,2025-03-26 16:50,2025-03-30 20:50,agent7,user894,Hardware,VPN,Corporate Network,No
+INC1000135,High CPU on server,Windows,Network Ops,3 - Moderate,In Progress,2025-03-26 22:19,2025-03-27 09:19,agent23,user778,Access,Router,Internet,Yes
+INC1000492,Application unavailable,VPN,DBA,4 - Low,Resolved,2025-04-08 15:11,2025-04-11 22:11,agent8,user304,Hardware,Router,ERP,Yes
+INC1000272,High CPU on server,Linux,Server Team,3 - Moderate,In Progress,2025-04-09 18:36,2025-04-13 15:36,agent15,user980,Software,Switch,ERP,No
+INC1000033,Disk space alert,VPN,Service Desk,3 - Moderate,Resolved,2025-04-11 17:02,2025-04-15 21:02,agent6,user522,Network,Router,Email,No
+INC1000150,Interface down on Cisco switch,Email,Server Team,2 - High,In Progress,2025-04-14 08:42,2025-04-18 13:42,agent25,user440,Software,Switch,Email,No
+INC1000446,Database timeout,Windows,NOC,3 - Moderate,Closed,2025-04-17 08:49,2025-04-19 07:49,agent4,user459,Database,Router,Internet,No
+INC1000276,Disk space alert,Linux,Network Ops,3 - Moderate,In Progress,2025-04-17 11:21,2025-04-22 11:21,agent22,user276,Access,Outlook,ERP,Yes
+INC1000176,Packet loss observed,SAP,Network Ops,3 - Moderate,In Progress,2025-04-21 05:34,2025-04-21 11:34,agent10,user175,Access,Linux,Identity,No
+INC1000427,Disk space alert,Linux,Server Team,4 - Low,In Progress,2025-04-25 00:52,2025-04-25 11:52,agent17,user393,Database,Switch,Corporate Network,No
+INC1000467,High CPU on server,Cisco,NOC,2 - High,In Progress,2025-04-25 11:22,2025-04-29 14:22,agent20,user446,Network,Switch,Email,No
+INC1000159,High CPU on server,Security,Network Ops,4 - Low,Closed,2025-04-25 22:49,2025-04-28 07:49,agent11,user765,Hardware,Router,ERP,Yes
+INC1000253,Disk space alert,Linux,Server Team,2 - High,Resolved,2025-04-26 22:55,2025-04-30 15:55,agent19,user492,Access,Router,Identity,No
+INC1000013,Packet loss observed,Network,Server Team,2 - High,Closed,2025-04-27 10:15,2025-05-01 12:15,agent16,user119,Network,VPN,Email,No
+INC1000113,Application unavailable,Email,NOC,4 - Low,Resolved,2025-04-27 17:28,2025-04-28 13:28,agent3,user542,Network,Oracle,Email,No
+INC1000353,Packet loss observed,Network,Server Team,4 - Low,Resolved,2025-04-28 10:05,2025-05-03 03:05,agent22,user210,Network,Switch,ERP,No
+INC1000119,High CPU on server,Windows,Network Ops,3 - Moderate,In Progress,2025-04-29 04:46,2025-05-01 10:46,agent11,user895,Database,Linux,ERP,Yes
+INC1000384,Packet loss observed,Database,Service Desk,3 - Moderate,Resolved,2025-04-29 23:29,2025-04-30 05:29,agent19,user966,Hardware,Switch,Email,No
+INC1000232,High CPU on server,Linux,Network Ops,4 - Low,Closed,2025-05-02 03:42,2025-05-05 23:42,agent4,user193,Network,VPN,Identity,No
+INC1000229,Email delivery delayed,Security,Security,4 - Low,Closed,2025-05-05 03:24,2025-05-09 04:24,agent2,user200,Access,Router,ERP,No
+INC1000038,Database timeout,Network,Security,3 - Moderate,Closed,2025-05-06 04:33,2025-05-11 00:33,agent1,user632,Database,Oracle,Corporate Network,No
+INC1000409,VPN connectivity issue,Network,Security,4 - Low,Closed,2025-05-08 10:34,2025-05-10 23:34,agent4,user820,Database,Oracle,Email,No
+INC1000303,User unable to login,SAP,NOC,2 - High,Closed,2025-05-08 15:57,2025-05-10 02:57,agent2,user928,Access,Linux,Email,No
+INC1000213,User unable to login,Email,DBA,3 - Moderate,Closed,2025-05-08 16:39,2025-05-10 00:39,agent3,user648,Software,Switch,Email,No
+INC1000245,Packet loss observed,VPN,Network Ops,4 - Low,Resolved,2025-05-10 19:16,2025-05-13 07:16,agent16,user207,Hardware,Windows,ERP,Yes
+INC1000406,Database timeout,VPN,DBA,4 - Low,In Progress,2025-05-11 20:41,2025-05-13 01:41,agent17,user192,Access,VPN,Internet,Yes
+INC1000499,User unable to login,Windows,Network Ops,2 - High,In Progress,2025-05-12 13:30,2025-05-16 13:30,agent10,user341,Database,VPN,ERP,No
+INC1000396,Application unavailable,VPN,Server Team,4 - Low,Resolved,2025-05-13 21:26,2025-05-18 07:26,agent5,user864,Access,Outlook,Internet,No
+INC1000445,VPN connectivity issue,SAP,Network Ops,4 - Low,Closed,2025-05-16 10:44,2025-05-16 23:44,agent21,user198,Access,Oracle,Email,No
+INC1000016,Application unavailable,Security,DBA,4 - Low,Resolved,2025-05-16 21:45,2025-05-20 11:45,agent8,user330,Network,VPN,ERP,No
+INC1000040,High CPU on server,SAP,DBA,3 - Moderate,In Progress,2025-05-19 13:17,2025-05-23 07:17,agent13,user793,Software,Linux,Internet,No
+INC1000367,Application unavailable,Cisco,Server Team,3 - Moderate,Closed,2025-05-20 05:37,2025-05-24 14:37,agent3,user977,Access,Windows,Email,Yes
+INC1000296,Packet loss observed,SAP,NOC,3 - Moderate,Closed,2025-05-21 02:25,2025-05-25 16:25,agent4,user923,Software,Switch,ERP,Yes
+INC1000341,Interface down on Cisco switch,Windows,Security,4 - Low,In Progress,2025-05-21 06:16,2025-05-23 08:16,agent8,user802,Database,Oracle,Identity,No
+INC1000041,Database timeout,Database,Service Desk,4 - Low,Closed,2025-05-22 09:47,2025-05-25 08:47,agent19,user721,Hardware,Windows,Identity,No
+INC1000346,Application unavailable,VPN,Network Ops,4 - Low,In Progress,2025-05-24 19:53,2025-05-27 20:53,agent6,user897,Network,Windows,Email,No
+INC1000078,Disk space alert,Security,NOC,3 - Moderate,Closed,2025-05-26 17:37,2025-05-30 10:37,agent3,user422,Hardware,VPN,ERP,No
+INC1000301,VPN connectivity issue,Email,Network Ops,3 - Moderate,Closed,2025-05-27 00:05,2025-05-31 17:05,agent5,user529,Software,Oracle,Internet,No
+INC1000459,High CPU on server,VPN,Network Ops,4 - Low,Resolved,2025-05-27 17:05,2025-05-28 18:05,agent21,user566,Database,Windows,Email,No
+INC1000450,VPN connectivity issue,VPN,Security,2 - High,Resolved,2025-05-28 13:18,2025-05-29 11:18,agent22,user357,Network,Router,Corporate Network,No
+INC1000044,Interface down on Cisco switch,Linux,DBA,4 - Low,Closed,2025-05-28 21:44,2025-06-02 15:44,agent8,user251,Network,Outlook,ERP,No
+INC1000413,Email delivery delayed,Cisco,Security,3 - Moderate,Closed,2025-05-29 00:57,2025-06-02 08:57,agent16,user315,Database,Router,Identity,Yes
+INC1000049,Application unavailable,Linux,NOC,3 - Moderate,Resolved,2025-05-29 05:41,2025-05-31 10:41,agent14,user498,Database,Oracle,ERP,No
+INC1000199,Application unavailable,Security,Security,3 - Moderate,Resolved,2025-05-29 23:55,2025-06-02 17:55,agent25,user353,Database,Outlook,ERP,No
+INC1000387,Email delivery delayed,Windows,Service Desk,3 - Moderate,Resolved,2025-05-30 01:31,2025-06-01 23:31,agent22,user439,Hardware,VPN,Email,No
+INC1000444,Packet loss observed,Security,Security,2 - High,Closed,2025-06-03 09:42,2025-06-06 01:42,agent16,user407,Hardware,Linux,Internet,Yes
+INC1000019,VPN connectivity issue,Email,NOC,3 - Moderate,Closed,2025-06-05 00:04,2025-06-07 05:04,agent24,user447,Network,Router,Corporate Network,No
+INC1000442,User unable to login,Windows,DBA,3 - Moderate,Closed,2025-06-05 06:52,2025-06-06 09:52,agent15,user284,Database,Router,Internet,No
+INC1000258,Interface down on Cisco switch,Database,NOC,4 - Low,Closed,2025-06-06 05:27,2025-06-06 19:27,agent9,user456,Network,Windows,ERP,No
+INC1000039,User unable to login,Windows,Security,4 - Low,Resolved,2025-06-10 23:57,2025-06-11 08:57,agent24,user407,Database,VPN,Identity,No
+INC1000394,Email delivery delayed,Security,NOC,1 - Critical,In Progress,2025-06-12 08:10,2025-06-14 01:10,agent24,user733,Network,Outlook,Internet,Yes
+INC1000351,High CPU on server,Windows,DBA,4 - Low,Closed,2025-06-12 20:06,2025-06-17 14:06,agent25,user292,Software,Outlook,Identity,Yes
+INC1000236,Application unavailable,Email,Network Ops,3 - Moderate,Closed,2025-06-13 14:57,2025-06-15 02:57,agent8,user838,Access,Linux,Internet,No
+INC1000126,Disk space alert,Linux,Server Team,2 - High,Resolved,2025-06-15 04:53,2025-06-19 17:53,agent13,user991,Hardware,Oracle,Email,No
+INC1000075,Disk space alert,Windows,Server Team,3 - Moderate,Closed,2025-06-16 00:25,2025-06-16 11:25,agent1,user193,Software,Oracle,Internet,Yes
+INC1000428,Packet loss observed,Database,Service Desk,3 - Moderate,Resolved,2025-06-16 23:01,2025-06-17 01:01,agent20,user622,Database,Oracle,Corporate Network,No
+INC1000171,Interface down on Cisco switch,Windows,Server Team,3 - Moderate,Resolved,2025-06-17 10:50,2025-06-19 16:50,agent11,user982,Hardware,Oracle,Email,No
+INC1000354,Database timeout,Cisco,Security,2 - High,Resolved,2025-06-21 02:37,2025-06-23 03:37,agent7,user811,Network,VPN,Identity,Yes
+INC1000156,High CPU on server,Cisco,Network Ops,4 - Low,Closed,2025-06-22 08:28,2025-06-25 14:28,agent2,user844,Hardware,Linux,Identity,No
+INC1000047,Database timeout,Security,DBA,4 - Low,In Progress,2025-06-25 13:54,2025-06-26 23:54,agent8,user381,Access,Switch,Email,No
+INC1000112,User unable to login,Cisco,DBA,3 - Moderate,Closed,2025-06-26 17:35,2025-07-01 11:35,agent24,user197,Hardware,Windows,Email,No
+INC1000102,Packet loss observed,Linux,Server Team,4 - Low,In Progress,2025-06-28 08:31,2025-06-30 08:31,agent24,user258,Access,Oracle,ERP,No
+INC1000283,Application unavailable,VPN,Network Ops,3 - Moderate,Resolved,2025-06-29 13:30,2025-07-02 07:30,agent9,user891,Network,Linux,ERP,No
+INC1000085,Interface down on Cisco switch,SAP,Server Team,3 - Moderate,Closed,2025-06-29 16:14,2025-07-04 16:14,agent8,user976,Access,Switch,Email,No
+INC1000267,Disk space alert,SAP,Security,4 - Low,Resolved,2025-06-30 14:06,2025-06-30 15:06,agent21,user409,Software,Outlook,Email,Yes
+INC1000202,Application unavailable,Database,Security,2 - High,Resolved,2025-06-30 19:20,2025-07-03 20:20,agent13,user360,Network,Oracle,Corporate Network,Yes
+INC1000237,VPN connectivity issue,Linux,Network Ops,2 - High,In Progress,2025-07-01 15:09,2025-07-02 05:09,agent13,user923,Hardware,Windows,Email,No
+INC1000109,VPN connectivity issue,Cisco,DBA,4 - Low,Closed,2025-07-01 18:31,2025-07-05 05:31,agent22,user210,Access,Oracle,Identity,Yes
+INC1000141,Disk space alert,Security,Server Team,3 - Moderate,Closed,2025-07-04 14:20,2025-07-08 17:20,agent6,user936,Software,Outlook,Internet,No
+INC1000056,User unable to login,VPN,Server Team,3 - Moderate,In Progress,2025-07-07 04:51,2025-07-10 22:51,agent24,user835,Network,Outlook,Corporate Network,No
+INC1000217,Application unavailable,Windows,Service Desk,4 - Low,Closed,2025-07-07 22:56,2025-07-08 11:56,agent11,user523,Network,Linux,Corporate Network,No
+INC1000050,Database timeout,Linux,DBA,4 - Low,In Progress,2025-07-16 11:32,2025-07-16 12:32,agent24,user852,Database,Outlook,Internet,No
+INC1000365,Disk space alert,VPN,Server Team,4 - Low,In Progress,2025-07-20 07:49,2025-07-22 04:49,agent2,user111,Software,Linux,Identity,No
+INC1000419,Packet loss observed,Network,Security,2 - High,In Progress,2025-07-20 13:37,2025-07-24 02:37,agent14,user634,Access,VPN,ERP,No
+INC1000051,Application unavailable,Network,DBA,3 - Moderate,Closed,2025-07-25 05:15,2025-07-26 10:15,agent22,user795,Access,Oracle,Corporate Network,No
+INC1000368,Email delivery delayed,Linux,DBA,4 - Low,Resolved,2025-08-01 07:42,2025-08-05 07:42,agent18,user662,Network,Outlook,ERP,No
+INC1000356,Database timeout,Security,Service Desk,4 - Low,Closed,2025-08-01 14:31,2025-08-02 16:31,agent23,user519,Hardware,Router,ERP,No
+INC1000082,Packet loss observed,Database,DBA,4 - Low,Closed,2025-08-02 02:23,2025-08-07 02:23,agent16,user349,Access,Linux,Corporate Network,No
+INC1000345,Disk space alert,Security,Network Ops,4 - Low,Closed,2025-08-03 17:34,2025-08-04 09:34,agent2,user991,Software,Router,Corporate Network,No
+INC1000168,High CPU on server,VPN,Security,2 - High,In Progress,2025-08-05 08:38,2025-08-08 19:38,agent24,user719,Hardware,Outlook,Internet,Yes
+INC1000375,Interface down on Cisco switch,Database,DBA,3 - Moderate,Closed,2025-08-06 13:17,2025-08-11 06:17,agent10,user563,Software,Router,Identity,No
+INC1000180,Application unavailable,Database,DBA,3 - Moderate,Resolved,2025-08-09 01:02,2025-08-13 12:02,agent12,user439,Network,Windows,Internet,No
+INC1000342,Packet loss observed,VPN,Network Ops,4 - Low,Resolved,2025-08-09 01:02,2025-08-10 16:02,agent16,user231,Hardware,Oracle,Internet,No
+INC1000138,Packet loss observed,Network,Security,3 - Moderate,Closed,2025-08-09 08:01,2025-08-13 11:01,agent25,user732,Software,Linux,Identity,No
+INC1000390,Application unavailable,Network,Network Ops,3 - Moderate,In Progress,2025-08-14 11:24,2025-08-18 18:24,agent7,user428,Database,Switch,ERP,No
+INC1000174,Database timeout,Cisco,NOC,3 - Moderate,Resolved,2025-08-14 19:09,2025-08-17 07:09,agent13,user617,Access,Router,Corporate Network,No
+INC1000167,Email delivery delayed,Database,Service Desk,3 - Moderate,In Progress,2025-08-18 00:57,2025-08-22 19:57,agent18,user381,Software,Oracle,Email,Yes
+INC1000422,Interface down on Cisco switch,Windows,DBA,3 - Moderate,Closed,2025-08-18 17:03,2025-08-18 18:03,agent4,user258,Access,Oracle,Internet,No
+INC1000464,Application unavailable,Linux,Security,4 - Low,Closed,2025-08-19 18:44,2025-08-23 08:44,agent11,user262,Network,Oracle,Internet,Yes
+INC1000475,Database timeout,Network,Network Ops,4 - Low,Resolved,2025-08-23 10:01,2025-08-26 18:01,agent20,user835,Network,Switch,Corporate Network,No
+INC1000149,Packet loss observed,Security,NOC,3 - Moderate,Closed,2025-08-23 14:27,2025-08-26 12:27,agent16,user144,Access,VPN,Email,Yes
+INC1000453,VPN connectivity issue,Windows,Network Ops,2 - High,Closed,2025-08-24 03:11,2025-08-28 15:11,agent15,user991,Database,VPN,Internet,No
+INC1000200,Email delivery delayed,Network,Server Team,3 - Moderate,In Progress,2025-08-25 05:51,2025-08-29 00:51,agent7,user686,Database,Router,Corporate Network,No
+INC1000477,Database timeout,Email,Service Desk,4 - Low,In Progress,2025-08-25 21:39,2025-08-26 03:39,agent4,user203,Software,Linux,Identity,No
+INC1000223,Disk space alert,VPN,NOC,1 - Critical,Resolved,2025-08-31 02:52,2025-09-01 15:52,agent17,user252,Software,Router,Internet,No
+INC1000020,High CPU on server,Database,DBA,2 - High,Resolved,2025-08-31 13:05,2025-09-02 23:05,agent3,user553,Database,Switch,ERP,Yes
+INC1000398,Database timeout,SAP,Security,4 - Low,In Progress,2025-09-01 05:14,2025-09-04 04:14,agent24,user452,Software,Windows,Internet,No
+INC1000027,High CPU on server,Windows,NOC,3 - Moderate,Resolved,2025-09-01 14:13,2025-09-02 18:13,agent12,user391,Software,Windows,Internet,No
+INC1000392,Disk space alert,Email,Security,4 - Low,In Progress,2025-09-01 16:27,2025-09-06 03:27,agent5,user124,Access,Oracle,Email,Yes
+INC1000457,Packet loss observed,Linux,DBA,2 - High,Resolved,2025-09-09 19:24,2025-09-11 19:24,agent6,user832,Access,Outlook,Identity,No
+INC1000257,Email delivery delayed,Database,Server Team,2 - High,Closed,2025-09-10 23:38,2025-09-13 17:38,agent18,user942,Network,Outlook,Identity,No
+INC1000219,User unable to login,Database,DBA,4 - Low,In Progress,2025-09-11 16:43,2025-09-15 04:43,agent21,user857,Access,Windows,Corporate Network,No
+INC1000231,Disk space alert,Email,Server Team,3 - Moderate,Closed,2025-09-13 13:22,2025-09-15 14:22,agent8,user830,Network,Switch,Email,No
+INC1000374,Application unavailable,Security,Service Desk,3 - Moderate,In Progress,2025-09-13 16:53,2025-09-18 16:53,agent19,user277,Software,Switch,Identity,No
+INC1000274,Database timeout,Network,Security,4 - Low,Closed,2025-09-13 20:03,2025-09-17 01:03,agent7,user630,Database,Linux,Corporate Network,No
+INC1000254,High CPU on server,VPN,Network Ops,3 - Moderate,Closed,2025-09-15 00:19,2025-09-15 22:19,agent20,user154,Hardware,Switch,Identity,No
+INC1000114,Packet loss observed,Security,Network Ops,3 - Moderate,In Progress,2025-09-16 03:30,2025-09-16 11:30,agent4,user520,Hardware,Outlook,Identity,Yes
+INC1000432,User unable to login,Email,Server Team,3 - Moderate,Closed,2025-09-17 21:37,2025-09-18 07:37,agent18,user932,Database,VPN,Identity,No
+INC1000184,Application unavailable,Security,DBA,4 - Low,Closed,2025-09-19 15:41,2025-09-21 09:41,agent6,user570,Database,VPN,Internet,No
+INC1000490,Packet loss observed,SAP,Service Desk,4 - Low,Resolved,2025-09-19 20:55,2025-09-23 03:55,agent9,user895,Access,VPN,Internet,Yes
+INC1000481,Packet loss observed,Database,Network Ops,3 - Moderate,Closed,2025-09-21 09:46,2025-09-24 07:46,agent15,user506,Network,Oracle,ERP,No
+INC1000433,User unable to login,Cisco,Security,4 - Low,Closed,2025-09-21 10:13,2025-09-24 00:13,agent19,user982,Network,Windows,ERP,No
+INC1000402,User unable to login,Linux,Service Desk,3 - Moderate,Resolved,2025-09-23 06:39,2025-09-26 07:39,agent11,user352,Software,Oracle,Identity,No
+INC1000306,Interface down on Cisco switch,Cisco,Server Team,2 - High,Closed,2025-09-24 21:47,2025-09-27 22:47,agent6,user602,Network,Switch,ERP,No
+INC1000260,Packet loss observed,VPN,Network Ops,3 - Moderate,In Progress,2025-09-26 18:57,2025-09-28 15:57,agent10,user396,Database,VPN,Internet,Yes
+INC1000484,Interface down on Cisco switch,Email,Security,3 - Moderate,Closed,2025-09-27 02:39,2025-09-29 06:39,agent16,user277,Access,Outlook,Internet,Yes
+INC1000235,Disk space alert,VPN,Service Desk,2 - High,Closed,2025-09-28 06:06,2025-10-01 01:06,agent10,user374,Access,Router,ERP,No
+INC1000094,Database timeout,Network,Security,4 - Low,Closed,2025-09-30 11:16,2025-10-02 01:16,agent9,user108,Database,Outlook,ERP,No
+INC1000410,Disk space alert,Linux,Network Ops,3 - Moderate,In Progress,2025-10-03 10:28,2025-10-06 08:28,agent21,user955,Network,Linux,Email,No
+INC1000025,Email delivery delayed,Linux,Security,1 - Critical,In Progress,2025-10-03 15:50,2025-10-06 20:50,agent19,user635,Hardware,VPN,Corporate Network,No
+INC1000264,Email delivery delayed,Cisco,Security,4 - Low,In Progress,2025-10-06 00:26,2025-10-06 01:26,agent23,user466,Network,Outlook,Internet,No
+INC1000032,High CPU on server,Network,Network Ops,2 - High,Closed,2025-10-06 10:45,2025-10-09 09:45,agent2,user466,Software,Oracle,Corporate Network,Yes
+INC1000378,Disk space alert,Security,Network Ops,4 - Low,Closed,2025-10-06 16:17,2025-10-09 18:17,agent1,user635,Network,Switch,Identity,No
+INC1000338,User unable to login,Security,Security,1 - Critical,In Progress,2025-10-07 23:37,2025-10-08 13:37,agent20,user389,Hardware,Oracle,ERP,No
+INC1000430,Email delivery delayed,Email,Server Team,3 - Moderate,Closed,2025-10-09 05:19,2025-10-10 07:19,agent24,user949,Database,Linux,Email,No
+INC1000277,Interface down on Cisco switch,Network,NOC,1 - Critical,Closed,2025-10-10 05:14,2025-10-10 14:14,agent17,user393,Database,Outlook,Identity,No
+INC1000017,VPN connectivity issue,SAP,NOC,1 - Critical,Resolved,2025-10-11 01:19,2025-10-12 06:19,agent11,user172,Database,Router,Email,No
+INC1000002,VPN connectivity issue,VPN,Security,4 - Low,Closed,2025-10-11 16:42,2025-10-13 04:42,agent11,user384,Software,Router,Email,Yes
+INC1000130,Email delivery delayed,Database,DBA,3 - Moderate,Closed,2025-10-13 08:51,2025-10-13 16:51,agent2,user158,Hardware,Outlook,Email,Yes
+INC1000240,Packet loss observed,Network,Security,2 - High,Closed,2025-10-13 23:54,2025-10-16 21:54,agent23,user314,Access,Outlook,Email,Yes
+INC1000334,Application unavailable,Security,Network Ops,2 - High,Closed,2025-10-15 09:46,2025-10-17 19:46,agent6,user957,Hardware,Oracle,ERP,No
+INC1000485,Disk space alert,Email,NOC,3 - Moderate,Closed,2025-10-16 07:54,2025-10-19 18:54,agent12,user936,Access,Windows,ERP,No
+INC1000482,Database timeout,Network,Network Ops,3 - Moderate,Resolved,2025-10-16 17:49,2025-10-16 20:49,agent7,user976,Hardware,Switch,Email,No
+INC1000111,Packet loss observed,Linux,NOC,3 - Moderate,In Progress,2025-10-18 00:11,2025-10-20 20:11,agent4,user973,Database,Oracle,Corporate Network,No
+INC1000307,Application unavailable,Network,Network Ops,1 - Critical,In Progress,2025-10-21 07:48,2025-10-22 12:48,agent7,user925,Software,VPN,Corporate Network,No
+INC1000230,Disk space alert,Windows,NOC,4 - Low,In Progress,2025-10-24 01:09,2025-10-28 04:09,agent9,user902,Access,Windows,Corporate Network,No
+INC1000070,Interface down on Cisco switch,Security,DBA,4 - Low,Closed,2025-10-24 22:34,2025-10-28 03:34,agent15,user404,Database,Windows,Email,Yes
+INC1000416,High CPU on server,SAP,DBA,4 - Low,In Progress,2025-10-25 02:27,2025-10-27 15:27,agent5,user913,Database,Outlook,Corporate Network,No
+INC1000117,Database timeout,Network,Service Desk,4 - Low,Closed,2025-10-27 00:29,2025-10-31 23:29,agent23,user880,Hardware,VPN,Email,Yes
+INC1000071,Interface down on Cisco switch,SAP,Network Ops,2 - High,In Progress,2025-10-27 12:20,2025-10-31 11:20,agent3,user260,Software,Router,Internet,Yes
+INC1000195,Disk space alert,Linux,Server Team,4 - Low,Closed,2025-10-28 13:01,2025-11-02 03:01,agent3,user510,Network,Router,Corporate Network,No
+INC1000363,VPN connectivity issue,VPN,DBA,4 - Low,Closed,2025-10-28 19:53,2025-10-30 20:53,agent4,user521,Access,Switch,ERP,No
+INC1000028,VPN connectivity issue,Security,Network Ops,4 - Low,In Progress,2025-10-29 02:29,2025-11-02 10:29,agent4,user999,Software,VPN,ERP,Yes
+INC1000164,Database timeout,Linux,Security,2 - High,In Progress,2025-10-29 07:32,2025-11-03 01:32,agent16,user638,Access,Outlook,Identity,Yes
+INC1000441,Packet loss observed,Database,Service Desk,3 - Moderate,Closed,2025-10-29 23:00,2025-11-03 14:00,agent16,user727,Hardware,VPN,Corporate Network,No
+INC1000348,Disk space alert,Linux,DBA,4 - Low,Closed,2025-10-31 06:43,2025-11-02 14:43,agent1,user138,Database,Router,Email,Yes
+INC1000103,Database timeout,Network,Security,4 - Low,Closed,2025-11-01 04:35,2025-11-03 09:35,agent7,user554,Access,Router,Email,Yes
+INC1000089,Database timeout,SAP,Security,3 - Moderate,Resolved,2025-11-02 14:16,2025-11-02 23:16,agent14,user200,Network,Windows,Corporate Network,No
+INC1000222,Application unavailable,Cisco,NOC,4 - Low,Resolved,2025-11-02 21:17,2025-11-06 07:17,agent18,user664,Access,Switch,ERP,No
+INC1000472,Interface down on Cisco switch,Windows,Security,3 - Moderate,Resolved,2025-11-04 08:41,2025-11-08 22:41,agent22,user651,Access,Router,Internet,No
+INC1000088,Email delivery delayed,Windows,Security,3 - Moderate,In Progress,2025-11-07 02:23,2025-11-10 19:23,agent13,user424,Access,Outlook,Internet,Yes
+INC1000080,Interface down on Cisco switch,Database,Server Team,4 - Low,Resolved,2025-11-08 18:27,2025-11-11 03:27,agent10,user548,Access,Switch,ERP,No
+INC1000010,Disk space alert,Email,DBA,4 - Low,Closed,2025-11-10 08:26,2025-11-11 05:26,agent20,user579,Database,VPN,Internet,Yes
+INC1000302,VPN connectivity issue,Linux,Security,3 - Moderate,Closed,2025-11-12 22:06,2025-11-17 05:06,agent16,user657,Access,VPN,Internet,No
+INC1000263,Email delivery delayed,Linux,Server Team,4 - Low,In Progress,2025-11-15 03:40,2025-11-19 09:40,agent9,user811,Hardware,Windows,Identity,No
+INC1000397,User unable to login,Network,Server Team,3 - Moderate,In Progress,2025-11-15 11:28,2025-11-16 06:28,agent5,user226,Network,Switch,Internet,No
+INC1000077,Email delivery delayed,Cisco,Network Ops,3 - Moderate,Closed,2025-11-16 01:14,2025-11-20 10:14,agent11,user428,Network,Outlook,Corporate Network,No
+INC1000291,VPN connectivity issue,Linux,Security,3 - Moderate,Resolved,2025-11-17 22:33,2025-11-22 07:33,agent8,user398,Hardware,Outlook,Email,No
+INC1000093,Application unavailable,Database,Service Desk,4 - Low,Closed,2025-11-19 06:40,2025-11-21 13:40,agent16,user209,Software,Windows,Internet,No
+INC1000147,Email delivery delayed,Email,DBA,4 - Low,In Progress,2025-11-19 06:55,2025-11-23 12:55,agent18,user116,Database,Linux,Corporate Network,No
+INC1000000,Database timeout,SAP,Service Desk,1 - Critical,Resolved,2025-11-19 15:46,2025-11-20 06:46,agent24,user204,Database,Switch,Internet,No
+INC1000157,Email delivery delayed,Linux,Network Ops,4 - Low,In Progress,2025-11-19 16:34,2025-11-23 22:34,agent24,user795,Software,Switch,Corporate Network,No
+INC1000131,Email delivery delayed,Security,DBA,4 - Low,Closed,2025-11-23 17:27,2025-11-28 08:27,agent19,user667,Network,Windows,Internet,No
+INC1000400,Email delivery delayed,Database,NOC,2 - High,Resolved,2025-11-23 17:36,2025-11-26 16:36,agent24,user694,Access,VPN,Email,No
+INC1000101,VPN connectivity issue,Network,Network Ops,2 - High,Closed,2025-11-27 06:42,2025-11-29 11:42,agent4,user199,Software,Linux,Corporate Network,No
+INC1000205,High CPU on server,Security,DBA,3 - Moderate,In Progress,2025-11-30 14:45,2025-12-05 05:45,agent5,user845,Software,Outlook,ERP,Yes
+INC1000268,User unable to login,VPN,NOC,3 - Moderate,Closed,2025-12-01 10:24,2025-12-03 09:24,agent21,user412,Software,Windows,ERP,Yes
+INC1000364,Packet loss observed,SAP,Security,1 - Critical,Closed,2025-12-01 17:35,2025-12-03 10:35,agent17,user635,Database,Switch,Identity,No
+INC1000015,High CPU on server,Database,Server Team,4 - Low,In Progress,2025-12-05 10:38,2025-12-07 23:38,agent14,user316,Database,Outlook,Corporate Network,No
+INC1000210,Database timeout,Database,NOC,3 - Moderate,In Progress,2025-12-05 19:15,2025-12-08 14:15,agent19,user852,Software,Oracle,Identity,No
+INC1000355,High CPU on server,Linux,NOC,3 - Moderate,In Progress,2025-12-07 13:34,2025-12-10 08:34,agent24,user732,Network,VPN,ERP,Yes
+INC1000407,High CPU on server,Security,Service Desk,4 - Low,Closed,2025-12-07 17:13,2025-12-09 00:13,agent6,user283,Database,Linux,Corporate Network,No
+INC1000046,User unable to login,Cisco,Server Team,4 - Low,In Progress,2025-12-11 12:33,2025-12-14 08:33,agent17,user536,Database,Windows,Corporate Network,No
+INC1000251,User unable to login,Linux,Server Team,3 - Moderate,Closed,2025-12-13 22:46,2025-12-18 13:46,agent19,user216,Hardware,VPN,Identity,No
+INC1000401,Database timeout,Email,Service Desk,3 - Moderate,Closed,2025-12-14 09:51,2025-12-17 21:51,agent16,user561,Hardware,Linux,Email,No
+INC1000043,Interface down on Cisco switch,VPN,NOC,3 - Moderate,Resolved,2025-12-15 13:49,2025-12-17 05:49,agent8,user586,Database,Outlook,ERP,No
+INC1000214,Email delivery delayed,SAP,Server Team,4 - Low,In Progress,2025-12-16 06:09,2025-12-19 12:09,agent22,user672,Software,Windows,Corporate Network,No
+INC1000429,VPN connectivity issue,VPN,NOC,3 - Moderate,Closed,2025-12-16 12:43,2025-12-16 17:43,agent25,user509,Hardware,Oracle,Identity,No
+INC1000479,Disk space alert,Email,Service Desk,4 - Low,Resolved,2025-12-16 21:27,2025-12-19 08:27,agent18,user511,Database,VPN,Corporate Network,No
+INC1000042,High CPU on server,Email,Network Ops,3 - Moderate,In Progress,2025-12-17 18:36,2025-12-18 22:36,agent22,user748,Database,VPN,ERP,No
+INC1000185,Database timeout,Cisco,Service Desk,4 - Low,Resolved,2025-12-17 23:06,2025-12-22 02:06,agent9,user671,Hardware,Router,Email,No
+INC1000343,Email delivery delayed,SAP,Network Ops,3 - Moderate,Resolved,2025-12-20 22:45,2025-12-25 18:45,agent24,user992,Hardware,Windows,Email,No
+INC1000011,Packet loss observed,Database,Security,2 - High,Closed,2025-12-21 09:24,2025-12-25 06:24,agent4,user400,Access,Router,Identity,Yes
+INC1000129,User unable to login,Windows,Service Desk,4 - Low,Closed,2025-12-22 01:14,2025-12-27 00:14,agent3,user580,Access,Oracle,Email,No
+INC1000190,Packet loss observed,VPN,DBA,2 - High,In Progress,2025-12-22 02:20,2025-12-26 05:20,agent16,user588,Software,Outlook,Email,No
+INC1000225,VPN connectivity issue,Email,DBA,4 - Low,Closed,2025-12-24 07:27,2025-12-28 17:27,agent13,user665,Access,Switch,ERP,No
+INC1000007,VPN connectivity issue,SAP,NOC,4 - Low,Closed,2025-12-24 18:08,2025-12-26 12:08,agent13,user374,Network,Router,Internet,No
+INC1000104,User unable to login,Network,DBA,3 - Moderate,Closed,2025-12-25 14:00,2025-12-27 14:00,agent7,user225,Access,Switch,Corporate Network,Yes
+INC1000073,Interface down on Cisco switch,Linux,NOC,4 - Low,In Progress,2025-12-26 21:47,2025-12-28 03:47,agent8,user763,Software,VPN,Corporate Network,Yes
+INC1000198,Database timeout,Windows,Server Team,4 - Low,Resolved,2025-12-29 03:56,2025-12-29 19:56,agent8,user236,Access,Router,Identity,No
+INC1000161,Interface down on Cisco switch,Email,Service Desk,4 - Low,Resolved,2026-01-01 00:44,2026-01-05 22:44,agent15,user276,Access,Switch,Email,No
+INC1000495,Disk space alert,Security,NOC,4 - Low,Closed,2026-01-01 21:03,2026-01-05 15:03,agent6,user161,Hardware,Router,Internet,No
+INC1000058,Email delivery delayed,Network,Network Ops,3 - Moderate,In Progress,2026-01-03 12:37,2026-01-07 15:37,agent14,user777,Hardware,Switch,Internet,No
+INC1000292,User unable to login,Cisco,Network Ops,4 - Low,Resolved,2026-01-06 06:28,2026-01-10 17:28,agent3,user307,Software,Outlook,Internet,Yes
+INC1000395,Packet loss observed,Email,Network Ops,2 - High,In Progress,2026-01-06 09:23,2026-01-10 22:23,agent10,user721,Network,VPN,Identity,No
+INC1000468,High CPU on server,Cisco,Service Desk,4 - Low,Closed,2026-01-06 17:42,2026-01-09 14:42,agent18,user907,Hardware,Outlook,Identity,No
+INC1000281,User unable to login,Security,Server Team,2 - High,In Progress,2026-01-06 20:54,2026-01-06 22:54,agent9,user270,Hardware,Router,Email,Yes
+INC1000278,Packet loss observed,Security,Server Team,2 - High,Resolved,2026-01-07 02:41,2026-01-09 06:41,agent9,user185,Hardware,Switch,Internet,No
+INC1000006,Email delivery delayed,VPN,Server Team,4 - Low,In Progress,2026-01-07 02:52,2026-01-12 02:52,agent8,user267,Access,Windows,Email,No
+INC1000371,High CPU on server,Cisco,Service Desk,1 - Critical,In Progress,2026-01-07 08:01,2026-01-07 22:01,agent24,user838,Access,Switch,Email,No
+INC1000333,Application unavailable,Security,DBA,3 - Moderate,In Progress,2026-01-09 07:19,2026-01-10 09:19,agent4,user797,Network,Router,Email,No
+INC1000250,Email delivery delayed,Email,Server Team,3 - Moderate,Resolved,2026-01-09 09:13,2026-01-10 13:13,agent12,user433,Software,Windows,ERP,No
+INC1000186,Application unavailable,Windows,DBA,4 - Low,Closed,2026-01-09 12:18,2026-01-10 15:18,agent18,user914,Hardware,VPN,ERP,No
+INC1000086,Disk space alert,VPN,DBA,4 - Low,Resolved,2026-01-09 18:24,2026-01-14 15:24,agent5,user614,Database,VPN,ERP,No
+INC1000125,Email delivery delayed,Linux,NOC,3 - Moderate,Closed,2026-01-13 02:01,2026-01-16 12:01,agent6,user920,Database,Windows,Email,Yes
+INC1000162,Database timeout,Database,Service Desk,3 - Moderate,In Progress,2026-01-13 02:47,2026-01-13 11:47,agent23,user817,Software,Outlook,Email,No
+INC1000385,High CPU on server,Windows,Server Team,2 - High,Resolved,2026-01-13 05:34,2026-01-18 05:34,agent25,user740,Database,Outlook,Email,No
+INC1000081,VPN connectivity issue,Security,DBA,3 - Moderate,Resolved,2026-01-13 07:18,2026-01-14 04:18,agent8,user961,Network,Windows,ERP,No
+INC1000337,Disk space alert,Linux,Network Ops,4 - Low,Closed,2026-01-15 14:26,2026-01-19 09:26,agent9,user323,Access,VPN,Internet,No
+INC1000370,Application unavailable,Email,NOC,3 - Moderate,In Progress,2026-01-18 15:28,2026-01-22 04:28,agent8,user102,Hardware,VPN,Email,No
+INC1000247,Email delivery delayed,Database,NOC,3 - Moderate,In Progress,2026-01-22 18:56,2026-01-26 12:56,agent4,user123,Hardware,Oracle,ERP,No
+INC1000012,Packet loss observed,VPN,Server Team,4 - Low,Resolved,2026-01-22 20:46,2026-01-27 13:46,agent21,user405,Database,Linux,Corporate Network,No
+INC1000084,Application unavailable,VPN,DBA,4 - Low,In Progress,2026-01-25 22:34,2026-01-27 13:34,agent16,user453,Hardware,Linux,Internet,No
+INC1000160,Disk space alert,Security,NOC,3 - Moderate,Closed,2026-02-02 09:58,2026-02-03 09:58,agent25,user366,Access,Router,Internet,No
+INC1000493,High CPU on server,Database,NOC,3 - Moderate,Closed,2026-02-05 10:48,2026-02-05 17:48,agent23,user923,Network,VPN,Identity,No
+INC1000284,VPN connectivity issue,SAP,NOC,1 - Critical,Closed,2026-02-06 09:08,2026-02-09 03:08,agent12,user492,Software,Router,ERP,No
+INC1000031,Disk space alert,Security,NOC,3 - Moderate,Resolved,2026-02-06 17:32,2026-02-09 02:32,agent3,user807,Software,Linux,ERP,No
+INC1000029,Database timeout,SAP,Security,2 - High,Closed,2026-02-07 15:39,2026-02-10 14:39,agent7,user803,Hardware,Linux,Identity,No
+INC1000382,Application unavailable,SAP,Security,3 - Moderate,In Progress,2026-02-08 15:00,2026-02-10 00:00,agent23,user763,Hardware,Outlook,Internet,No
+INC1000108,User unable to login,Security,Server Team,3 - Moderate,Resolved,2026-02-10 04:12,2026-02-10 13:12,agent15,user615,Software,Linux,ERP,No
+INC1000065,Application unavailable,Database,Network Ops,3 - Moderate,Closed,2026-02-10 09:14,2026-02-13 08:14,agent8,user223,Software,VPN,ERP,No
+INC1000098,Email delivery delayed,Cisco,NOC,3 - Moderate,Resolved,2026-02-10 20:52,2026-02-15 12:52,agent25,user331,Access,Outlook,Internet,No
+INC1000097,High CPU on server,Security,Network Ops,2 - High,In Progress,2026-02-11 14:03,2026-02-13 20:03,agent17,user379,Software,VPN,Identity,No
+INC1000486,VPN connectivity issue,Linux,NOC,4 - Low,Closed,2026-02-11 17:44,2026-02-15 05:44,agent17,user142,Hardware,Linux,Internet,No
+INC1000425,High CPU on server,Email,Service Desk,3 - Moderate,In Progress,2026-02-11 20:16,2026-02-13 02:16,agent13,user904,Hardware,Outlook,Internet,Yes
+INC1000439,Packet loss observed,Linux,DBA,2 - High,In Progress,2026-02-13 16:10,2026-02-16 18:10,agent2,user614,Hardware,Windows,Corporate Network,No
+INC1000054,Email delivery delayed,Cisco,NOC,3 - Moderate,In Progress,2026-02-15 02:28,2026-02-19 13:28,agent18,user153,Hardware,Router,ERP,Yes
+INC1000228,Disk space alert,Email,Network Ops,4 - Low,Resolved,2026-02-15 07:02,2026-02-19 17:02,agent19,user346,Database,Outlook,Identity,No
+INC1000140,Interface down on Cisco switch,Security,Service Desk,4 - Low,Closed,2026-02-15 09:35,2026-02-19 09:35,agent16,user955,Software,VPN,Internet,No
+INC1000273,Disk space alert,Windows,DBA,3 - Moderate,Closed,2026-02-15 10:36,2026-02-16 02:36,agent5,user353,Hardware,Oracle,ERP,No
+INC1000388,Packet loss observed,Network,NOC,3 - Moderate,In Progress,2026-02-15 14:31,2026-02-18 22:31,agent12,user556,Software,Oracle,Internet,No
+INC1000153,User unable to login,Network,Security,2 - High,Closed,2026-02-16 02:21,2026-02-19 13:21,agent9,user227,Hardware,Windows,Identity,No
+INC1000380,Application unavailable,Email,Server Team,1 - Critical,In Progress,2026-02-16 08:00,2026-02-19 06:00,agent24,user675,Software,Oracle,Internet,No
+INC1000055,Interface down on Cisco switch,Network,Server Team,4 - Low,Resolved,2026-02-16 19:55,2026-02-16 23:55,agent8,user229,Access,Oracle,ERP,No
+INC1000212,Interface down on Cisco switch,Database,Security,3 - Moderate,Resolved,2026-02-16 23:20,2026-02-19 20:20,agent15,user159,Database,Windows,Identity,No
+INC1000322,VPN connectivity issue,Linux,Server Team,3 - Moderate,Closed,2026-02-18 13:22,2026-02-21 17:22,agent18,user803,Access,Linux,Corporate Network,No
+INC1000233,Email delivery delayed,VPN,DBA,2 - High,Closed,2026-02-22 08:31,2026-02-23 19:31,agent18,user668,Database,Windows,ERP,Yes
+INC1000221,Interface down on Cisco switch,Email,Security,3 - Moderate,Resolved,2026-02-24 16:18,2026-02-24 17:18,agent1,user323,Database,Windows,Email,Yes
+INC1000076,VPN connectivity issue,VPN,DBA,4 - Low,In Progress,2026-02-25 00:10,2026-02-28 15:10,agent21,user552,Hardware,Router,Internet,No
+INC1000473,Database timeout,Windows,DBA,2 - High,In Progress,2026-02-25 18:19,2026-02-28 17:19,agent11,user213,Network,Linux,ERP,Yes
+INC1000204,Disk space alert,Windows,DBA,4 - Low,Closed,2026-02-25 20:03,2026-03-01 07:03,agent13,user484,Network,Oracle,Internet,No
+INC1000166,VPN connectivity issue,Email,Server Team,3 - Moderate,Resolved,2026-02-27 08:29,2026-02-28 01:29,agent10,user268,Software,VPN,Corporate Network,No
+INC1000282,Disk space alert,Database,Server Team,1 - Critical,Resolved,2026-03-02 04:30,2026-03-07 00:30,agent9,user829,Database,Oracle,ERP,No
+INC1000391,Email delivery delayed,SAP,Security,3 - Moderate,In Progress,2026-03-03 15:42,2026-03-06 12:42,agent25,user318,Access,Outlook,ERP,No
+INC1000106,VPN connectivity issue,Database,Service Desk,4 - Low,Resolved,2026-03-04 11:16,2026-03-05 06:16,agent18,user356,Software,Switch,ERP,No
+INC1000134,VPN connectivity issue,Windows,NOC,4 - Low,Closed,2026-03-04 13:04,2026-03-06 09:04,agent4,user671,Access,VPN,Email,No
+INC1000383,Database timeout,Cisco,Service Desk,4 - Low,In Progress,2026-03-05 20:25,2026-03-09 17:25,agent3,user291,Software,Oracle,Internet,Yes
+INC1000447,Packet loss observed,Cisco,Security,3 - Moderate,Closed,2026-03-09 02:00,2026-03-10 15:00,agent3,user490,Database,VPN,Identity,No
+INC1000266,VPN connectivity issue,Network,NOC,4 - Low,In Progress,2026-03-15 07:02,2026-03-17 03:02,agent15,user116,Network,Outlook,Corporate Network,No
+INC1000242,Application unavailable,Linux,Server Team,2 - High,In Progress,2026-03-15 21:27,2026-03-17 22:27,agent23,user528,Database,Switch,Email,Yes
+INC1000386,Email delivery delayed,Windows,Server Team,3 - Moderate,Resolved,2026-03-16 12:57,2026-03-19 14:57,agent6,user633,Network,Outlook,Internet,No
+INC1000181,VPN connectivity issue,Cisco,Network Ops,4 - Low,In Progress,2026-03-21 20:35,2026-03-26 16:35,agent25,user692,Database,Router,ERP,No
+INC1000034,Interface down on Cisco switch,Database,Service Desk,4 - Low,In Progress,2026-03-26 02:44,2026-03-29 16:44,agent4,user491,Network,Outlook,Identity,No
+INC1000455,User unable to login,Linux,Network Ops,3 - Moderate,Resolved,2026-03-28 00:50,2026-03-28 12:50,agent10,user110,Network,Linux,Corporate Network,No
+INC1000279,Disk space alert,Email,Network Ops,3 - Moderate,In Progress,2026-03-30 15:19,2026-03-31 11:19,agent14,user847,Software,Switch,Corporate Network,Yes
+INC1000151,Application unavailable,Cisco,Security,2 - High,Resolved,2026-04-03 20:54,2026-04-07 07:54,agent5,user164,Access,Switch,Email,No
+INC1000252,Database timeout,Email,Security,4 - Low,Resolved,2026-04-04 01:10,2026-04-07 16:10,agent11,user220,Software,VPN,ERP,No
+INC1000443,Interface down on Cisco switch,Security,DBA,4 - Low,Closed,2026-04-04 09:36,2026-04-04 22:36,agent7,user249,Software,Windows,ERP,No
+INC1000224,Disk space alert,Email,Network Ops,3 - Moderate,Closed,2026-04-05 04:41,2026-04-07 02:41,agent15,user678,Software,Oracle,Corporate Network,No
+INC1000238,High CPU on server,Database,Network Ops,4 - Low,In Progress,2026-04-05 09:33,2026-04-09 19:33,agent23,user305,Access,VPN,Corporate Network,No
+INC1000431,Interface down on Cisco switch,Cisco,DBA,3 - Moderate,In Progress,2026-04-05 10:17,2026-04-06 22:17,agent1,user367,Software,Windows,Internet,Yes
+INC1000463,Email delivery delayed,SAP,DBA,4 - Low,Closed,2026-04-06 18:39,2026-04-08 19:39,agent8,user855,Network,Router,Identity,Yes
+INC1000241,Disk space alert,Cisco,Service Desk,4 - Low,In Progress,2026-04-08 02:37,2026-04-12 15:37,agent10,user347,Hardware,Oracle,Corporate Network,No
+INC1000069,Email delivery delayed,Network,Service Desk,3 - Moderate,Resolved,2026-04-10 13:20,2026-04-10 22:20,agent19,user411,Network,Router,ERP,No
+INC1000169,VPN connectivity issue,Database,Security,1 - Critical,Resolved,2026-04-12 23:31,2026-04-17 14:31,agent25,user685,Access,Linux,ERP,No
+INC1000177,Email delivery delayed,VPN,NOC,4 - Low,Closed,2026-04-13 00:55,2026-04-16 08:55,agent12,user913,Hardware,Linux,Email,No
+INC1000418,High CPU on server,Cisco,Server Team,4 - Low,In Progress,2026-04-13 23:20,2026-04-14 19:20,agent2,user998,Database,Linux,ERP,Yes
+INC1000262,Disk space alert,Cisco,Service Desk,4 - Low,In Progress,2026-04-15 12:01,2026-04-16 20:01,agent21,user375,Access,Windows,Identity,Yes
+INC1000004,User unable to login,SAP,Security,4 - Low,Resolved,2026-04-16 05:13,2026-04-19 14:13,agent2,user777,Software,Outlook,Email,Yes
+INC1000297,High CPU on server,SAP,DBA,4 - Low,Closed,2026-04-16 23:15,2026-04-21 03:15,agent22,user745,Network,Linux,Internet,No
+INC1000061,Application unavailable,SAP,DBA,2 - High,In Progress,2026-04-17 05:56,2026-04-22 05:56,agent20,user784,Access,VPN,ERP,No
+INC1000246,Database timeout,Windows,DBA,2 - High,Resolved,2026-04-17 16:53,2026-04-21 14:53,agent17,user594,Hardware,Windows,ERP,No
+INC1000095,Interface down on Cisco switch,Windows,Service Desk,4 - Low,In Progress,2026-04-18 21:14,2026-04-23 17:14,agent7,user735,Hardware,Oracle,Corporate Network,Yes
+INC1000474,VPN connectivity issue,SAP,NOC,2 - High,Closed,2026-04-20 17:07,2026-04-21 10:07,agent7,user201,Network,Linux,Identity,No
+INC1000403,User unable to login,Cisco,DBA,2 - High,Closed,2026-04-24 12:47,2026-04-26 11:47,agent12,user893,Hardware,Windows,Internet,Yes
+INC1000376,User unable to login,Security,Security,3 - Moderate,Resolved,2026-04-26 20:02,2026-04-30 14:02,agent7,user314,Database,Oracle,Email,No
+INC1000116,Database timeout,SAP,DBA,3 - Moderate,In Progress,2026-04-28 14:54,2026-05-01 14:54,agent25,user938,Database,Linux,Internet,Yes
+INC1000438,User unable to login,Cisco,Server Team,3 - Moderate,Closed,2026-04-30 16:03,2026-05-03 06:03,agent16,user287,Database,VPN,Identity,No
+INC1000289,Email delivery delayed,SAP,Server Team,4 - Low,Resolved,2026-05-01 10:37,2026-05-05 09:37,agent14,user603,Network,Router,Email,Yes
+INC1000405,Disk space alert,SAP,NOC,4 - Low,In Progress,2026-05-01 21:27,2026-05-04 14:27,agent9,user656,Database,Windows,Corporate Network,No
+INC1000311,VPN connectivity issue,VPN,Server Team,4 - Low,Closed,2026-05-02 19:15,2026-05-06 22:15,agent20,user326,Database,Switch,Identity,No
+INC1000062,Interface down on Cisco switch,Windows,Network Ops,2 - High,Closed,2026-05-02 22:54,2026-05-04 16:54,agent9,user710,Hardware,Linux,ERP,No
+INC1000360,High CPU on server,Windows,Network Ops,4 - Low,Closed,2026-05-03 18:24,2026-05-04 12:24,agent20,user374,Network,VPN,Email,No
+INC1000201,Interface down on Cisco switch,Cisco,NOC,3 - Moderate,In Progress,2026-05-05 16:46,2026-05-08 11:46,agent15,user928,Network,Windows,Corporate Network,No
+INC1000005,Disk space alert,Database,DBA,4 - Low,In Progress,2026-05-06 08:16,2026-05-07 14:16,agent12,user266,Hardware,VPN,Corporate Network,No
+INC1000270,Application unavailable,Email,Service Desk,4 - Low,Closed,2026-05-10 05:54,2026-05-12 12:54,agent3,user848,Network,Switch,Email,No
+INC1000036,Database timeout,Windows,Security,4 - Low,In Progress,2026-05-13 08:42,2026-05-13 17:42,agent13,user795,Database,VPN,ERP,Yes
+INC1000336,VPN connectivity issue,Cisco,Service Desk,4 - Low,In Progress,2026-05-13 13:52,2026-05-17 17:52,agent6,user715,Network,Router,Email,No
+INC1000079,VPN connectivity issue,Security,DBA,4 - Low,Closed,2026-05-13 19:06,2026-05-16 13:06,agent2,user292,Database,VPN,Internet,No
+INC1000053,Database timeout,Linux,Network Ops,2 - High,Resolved,2026-05-15 07:16,2026-05-17 19:16,agent15,user434,Hardware,Outlook,Identity,No
+INC1000448,User unable to login,Linux,Security,4 - Low,In Progress,2026-05-16 09:29,2026-05-17 07:29,agent19,user514,Network,Switch,Corporate Network,No
+INC1000366,Application unavailable,Windows,Service Desk,2 - High,Closed,2026-05-17 07:04,2026-05-18 05:04,agent9,user151,Database,Router,Internet,No
+INC1000142,Application unavailable,Windows,Server Team,2 - High,Resolved,2026-05-20 01:56,2026-05-21 10:56,agent23,user966,Database,Outlook,ERP,No
+INC1000037,Database timeout,Network,NOC,2 - High,In Progress,2026-05-23 05:10,2026-05-24 15:10,agent14,user453,Hardware,Windows,Internet,Yes
+INC1000271,High CPU on server,VPN,NOC,2 - High,In Progress,2026-05-26 06:49,2026-05-27 21:49,agent19,user108,Database,Oracle,Corporate Network,No
+INC1000314,Disk space alert,Windows,Server Team,3 - Moderate,Closed,2026-05-29 01:14,2026-05-31 06:14,agent4,user948,Access,Outlook,Internet,No
+INC1000170,Database timeout,Cisco,Service Desk,3 - Moderate,In Progress,2026-06-01 12:06,2026-06-04 21:06,agent13,user404,Access,Switch,ERP,No
+INC1000369,Application unavailable,Windows,Network Ops,3 - Moderate,Resolved,2026-06-02 08:52,2026-06-05 02:52,agent8,user964,Access,VPN,Internet,No
+INC1000349,Packet loss observed,SAP,NOC,4 - Low,In Progress,2026-06-03 20:12,2026-06-05 14:12,agent1,user741,Software,Router,Email,No
+INC1000154,High CPU on server,Cisco,Security,3 - Moderate,Closed,2026-06-05 21:15,2026-06-07 23:15,agent12,user916,Database,VPN,ERP,No
+INC1000187,High CPU on server,Database,NOC,4 - Low,Closed,2026-06-06 18:11,2026-06-08 21:11,agent23,user180,Hardware,Windows,Email,No
+INC1000329,Database timeout,Database,Network Ops,1 - Critical,Closed,2026-06-07 17:52,2026-06-09 17:52,agent23,user801,Network,Outlook,Corporate Network,No
+INC1000009,Interface down on Cisco switch,VPN,Server Team,3 - Moderate,Closed,2026-06-08 08:37,2026-06-11 11:37,agent3,user873,Network,Outlook,ERP,No
+INC1000110,High CPU on server,Email,Service Desk,3 - Moderate,Closed,2026-06-09 11:32,2026-06-09 22:32,agent20,user748,Database,Linux,Email,No
+INC1000340,Disk space alert,Windows,Security,4 - Low,Resolved,2026-06-09 19:22,2026-06-10 03:22,agent24,user126,Access,VPN,Email,No
+INC1000096,Database timeout,Cisco,NOC,4 - Low,In Progress,2026-06-12 16:39,2026-06-16 01:39,agent12,user849,Software,Switch,Email,No
+INC1000090,VPN connectivity issue,Database,Network Ops,1 - Critical,Closed,2026-06-12 17:02,2026-06-12 21:02,agent14,user249,Software,Linux,Identity,No
+INC1000030,Email delivery delayed,Linux,Network Ops,4 - Low,Resolved,2026-06-14 04:41,2026-06-19 01:41,agent1,user441,Software,Oracle,Email,No
+INC1000411,User unable to login,Windows,DBA,3 - Moderate,Closed,2026-06-15 16:13,2026-06-16 21:13,agent20,user106,Database,Router,Identity,No
+INC1000300,Application unavailable,VPN,NOC,3 - Moderate,In Progress,2026-06-16 12:01,2026-06-17 12:01,agent20,user731,Software,Oracle,Email,No
+INC1000357,Application unavailable,Windows,Service Desk,4 - Low,Resolved,2026-06-18 02:16,2026-06-19 05:16,agent1,user787,Network,Switch,Internet,No
+INC1000331,Application unavailable,Security,Network Ops,3 - Moderate,Resolved,2026-06-20 11:37,2026-06-24 21:37,agent17,user910,Software,Switch,Email,No
+INC1000216,Database timeout,Linux,DBA,3 - Moderate,In Progress,2026-06-21 19:11,2026-06-23 02:11,agent21,user467,Hardware,VPN,Email,No
+INC1000326,Packet loss observed,Linux,NOC,1 - Critical,Closed,2026-06-23 09:08,2026-06-28 01:08,agent5,user251,Database,Linux,Internet,Yes
+INC1000298,Email delivery delayed,SAP,Security,2 - High,Closed,2026-06-23 14:06,2026-06-27 23:06,agent5,user194,Hardware,Switch,ERP,No
+INC1000052,Packet loss observed,Network,DBA,4 - Low,In Progress,2026-06-25 05:29,2026-06-25 22:29,agent19,user778,Network,Switch,Identity,No
+INC1000377,High CPU on server,Security,Server Team,2 - High,In Progress,2026-06-26 12:15,2026-06-30 03:15,agent21,user430,Network,Outlook,Email,No
+INC1000415,Disk space alert,Network,Security,3 - Moderate,In Progress,2026-06-27 11:39,2026-06-28 11:39,agent22,user941,Hardware,Switch,Corporate Network,No
+INC1000227,Database timeout,Security,Server Team,4 - Low,In Progress,2026-06-28 19:34,2026-06-29 05:34,agent2,user283,Hardware,Switch,Corporate Network,No
+INC1000280,VPN connectivity issue,Database,Security,2 - High,In Progress,2026-06-29 04:18,2026-07-01 12:18,agent22,user858,Software,Switch,ERP,No
+INC1000327,Email delivery delayed,Database,Server Team,3 - Moderate,Closed,2026-06-29 09:54,2026-06-29 23:54,agent14,user370,Access,Oracle,Identity,No
+INC1000373,Email delivery delayed,Cisco,DBA,4 - Low,In Progress,2026-06-30 17:34,2026-07-04 03:34,agent19,user616,Software,Windows,ERP,Yes
+INC1000476,Application unavailable,Network,Network Ops,4 - Low,In Progress,2026-07-02 02:41,2026-07-06 20:41,agent24,user525,Hardware,Outlook,ERP,No
+INC1000193,Packet loss observed,Security,DBA,3 - Moderate,Resolved,2026-07-02 03:39,2026-07-03 22:39,agent17,user579,Hardware,Router,ERP,No
+INC1000248,High CPU on server,Security,Service Desk,3 - Moderate,Closed,2026-07-03 07:00,2026-07-07 06:00,agent18,user536,Access,Router,Identity,No
+INC1000480,Packet loss observed,Windows,Network Ops,4 - Low,Closed,2026-07-06 02:04,2026-07-08 00:04,agent25,user748,Access,Outlook,Email,No
+INC1000192,Disk space alert,Cisco,Service Desk,1 - Critical,In Progress,2026-07-06 09:34,2026-07-11 07:34,agent10,user997,Network,Switch,Email,Yes
+INC1000305,High CPU on server,VPN,Service Desk,4 - Low,In Progress,2026-07-07 09:30,2026-07-11 21:30,agent11,user925,Hardware,Linux,ERP,No
+INC1000408,Application unavailable,SAP,NOC,1 - Critical,Closed,2026-07-10 11:29,2026-07-12 09:29,agent12,user339,Network,Oracle,Corporate Network,No
