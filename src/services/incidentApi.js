@@ -1,4 +1,4 @@
-const API_BASE_URL = process.env.REACT_APP_API_BASE_URL || "http://127.0.0.1:5000";
+const API_BASE_URL = process.env.REACT_APP_API_BASE_URL || (process.env.NODE_ENV === "development" ? "http://127.0.0.1:5000" : "");
 const NEXT_STEPS_TIMEOUT_MS = 60000;
 
 export async function requestBedrockNextSteps({ issueDescription, matches, predictedPriority }) {
